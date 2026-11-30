@@ -1,0 +1,47 @@
+{
+  "source_commit": "5fcd5238c7869b8b34aa98a8ed60504fb480e2b4",
+  "checks": {
+    "exp5": {
+      "rows": 1650,
+      "statuses": {
+        "completed": 1454,
+        "timeout": 196
+      },
+      "workers": 16,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "sha256": "804dfff830935f7560d390dd0b914840a2c39f809ff4ec1c425cf371d034419a"
+    },
+    "exp6": {
+      "rows": 2475,
+      "statuses": {
+        "completed": 2475
+      },
+      "workers": 1,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "sha256": "a51103030fa1edb3954a0fc26c83f5e2114d5df267dfc4e96a6e6f32ceaf0917",
+      "paired_batch_conditions": 275
+    },
+    "exp7": {
+      "rows": 1000,
+      "statuses": {
+        "completed": 996,
+        "timeout": 4
+      },
+      "workers": 8,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "sha256": "0611182bbd8deaea5afff5bcf7fae6466a99b4c7b58b7ab4ed2ac8d3de83b067",
+      "threshold_task_conditions": 500
+    },
+    "exp8": {
+      "rows": 275,
+      "statuses": {
+        "completed": 238,
+        "timeout": 37
+      },
+      "workers": 8,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "sha256": "72406df8ef0ddf7b0fb0c5ad3afb09d3808a3bfaa36e6b773035b77cf18c6e29",
+      "paired_exact_conditions": 238
+    }
+  }
+}

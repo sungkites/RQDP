@@ -1,0 +1,13 @@
+﻿dataset,size,n_total,residual_completed,static_completed,rqdp_completed,both_completed,value_disagreements,rqdp_only_completed,residual_only_completed,median_residual_over_rqdp_expanded
+assets,16,180,180,180,180,180,0,0,0,1.0
+assets,24,180,180,180,180,180,0,0,0,1.0
+assets,32,180,180,180,180,180,0,0,0,1.0
+beers,16,180,180,180,180,180,0,0,0,1.0
+beers,24,180,179,129,179,179,0,0,0,1.0
+beers,32,180,160,92,164,160,0,4,0,1.0
+flights,16,30,30,30,30,30,0,0,0,1.3767
+flights,24,18,12,9,15,12,0,3,0,1.8717
+flights,32,12,8,6,8,8,0,0,0,2.9463
+hospital,16,180,180,180,180,180,0,0,0,1.0184
+hospital,24,180,90,94,90,90,0,0,0,1.0191
+hospital,32,150,75,75,75,75,0,0,0,1.0125

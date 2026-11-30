@@ -1,0 +1,9 @@
+{
+  "source": [
+    "exp2_anytime_completion.csv",
+    "exp5_residual_completion.csv",
+    "exp5_ablation_paired.csv"
+  ],
+  "panel_a": "All planned tasks included in denominator at each size.",
+  "panel_b": "Median expanded-state ratio only on mutually completed task pairs."
+}

@@ -1,0 +1,32 @@
+{
+  "flights": {
+    "n_tasks": 10,
+    "exact_costs": [
+      6,
+      7,
+      8
+    ],
+    "all_tasks_at_full_cost": false
+  },
+  "assets": {
+    "n_tasks": 145,
+    "exact_costs": [
+      8
+    ],
+    "all_tasks_at_full_cost": true
+  },
+  "hospital": {
+    "n_tasks": 100,
+    "exact_costs": [
+      8
+    ],
+    "all_tasks_at_full_cost": true
+  },
+  "beers": {
+    "n_tasks": 242,
+    "exact_costs": [
+      8
+    ],
+    "all_tasks_at_full_cost": true
+  }
+}

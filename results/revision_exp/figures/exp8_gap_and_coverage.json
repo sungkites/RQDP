@@ -1,0 +1,57 @@
+{
+  "source": [
+    "exp8_large_worst_summary.csv"
+  ],
+  "panel_a": "Mean gap on mutually completed exact-policy pairs; Hospital n=32 is missing, not zero.",
+  "panel_b": "All planned tasks retained in denominator.",
+  "paired_n": {
+    "assets:16": [
+      29,
+      30
+    ],
+    "assets:24": [
+      30,
+      30
+    ],
+    "assets:32": [
+      30,
+      30
+    ],
+    "beers:16": [
+      28,
+      30
+    ],
+    "beers:24": [
+      30,
+      30
+    ],
+    "beers:32": [
+      30,
+      30
+    ],
+    "flights:16": [
+      5,
+      5
+    ],
+    "flights:24": [
+      3,
+      3
+    ],
+    "flights:32": [
+      2,
+      2
+    ],
+    "hospital:16": [
+      30,
+      30
+    ],
+    "hospital:24": [
+      21,
+      30
+    ],
+    "hospital:32": [
+      0,
+      25
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+﻿dataset,method,completed,total,mean_worst_cost,cell,finite_state_cap,hard_time_limit_s,state_limit,max_allowed_states
+hospital,asr,0,1,,limit_exceeded (0/1),3000000,120.0,2000000,2265625
+hospital,ec2,0,1,,limit_exceeded (0/1),3000000,120.0,2000000,2265625
+hospital,ig,0,1,,limit_exceeded (0/1),3000000,120.0,2000000,2265625

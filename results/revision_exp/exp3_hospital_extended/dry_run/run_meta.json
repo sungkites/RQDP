@@ -1,0 +1,18 @@
+{
+  "experiment": "hospital_extended",
+  "git_commit": "5fcd5238c7869b8b34aa98a8ed60504fb480e2b4",
+  "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+  "logical_cpus": 100,
+  "python_version": "3.12.3 (main, Nov  6 2025, 13:44:16) [GCC 13.3.0]",
+  "platform": "Linux-6.14.0-33-generic-x86_64-with-glibc2.39",
+  "workers": 1,
+  "time_limit_seconds": 120.0,
+  "state_limit": 2000000,
+  "memory_total_gib": 117.979,
+  "created_utc": "2026-11-30T11:03:25.379740+00:00",
+  "dry_run": true,
+  "jobs": 3,
+  "finite_state_cap": 3000000,
+  "memory_limit_gib": 16.0,
+  "rss_sampling_interval_ms": 5
+}

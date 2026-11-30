@@ -1,0 +1,88 @@
+{
+  "source": [
+    "exp7_thresholds_summary.csv"
+  ],
+  "unit": "Fixed size-eight batch; each point is the mean of mutually completed RQDP/RBG pairs.",
+  "paired_n": {
+    "assets:2-2": [
+      29,
+      30
+    ],
+    "assets:2-6": [
+      30,
+      30
+    ],
+    "assets:4-4": [
+      30,
+      30
+    ],
+    "assets:6-2": [
+      29,
+      30
+    ],
+    "assets:6-6": [
+      30,
+      30
+    ],
+    "beers:2-2": [
+      30,
+      30
+    ],
+    "beers:2-6": [
+      30,
+      30
+    ],
+    "beers:4-4": [
+      30,
+      30
+    ],
+    "beers:6-2": [
+      30,
+      30
+    ],
+    "beers:6-6": [
+      30,
+      30
+    ],
+    "flights:2-2": [
+      10,
+      10
+    ],
+    "flights:2-6": [
+      10,
+      10
+    ],
+    "flights:4-4": [
+      10,
+      10
+    ],
+    "flights:6-2": [
+      10,
+      10
+    ],
+    "flights:6-6": [
+      9,
+      10
+    ],
+    "hospital:2-2": [
+      30,
+      30
+    ],
+    "hospital:2-6": [
+      30,
+      30
+    ],
+    "hospital:4-4": [
+      30,
+      30
+    ],
+    "hospital:6-2": [
+      30,
+      30
+    ],
+    "hospital:6-6": [
+      29,
+      30
+    ]
+  }
+}

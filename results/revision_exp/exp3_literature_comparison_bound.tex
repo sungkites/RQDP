@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean worst-case record inspections on size-eight tasks (lower is better).}
+\label{tab:literature_criteria_complete}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Policy & Flights ($N=10$) & UniAssets ($N=145$) & Hospital ($N=100$) & Beers ($N=242$) \\
+\midrule
+IG & 7.70 & 8.00 & $8.00^{\dagger}$ & $8.00^{\dagger}$ \\
+EC$^2$ \cite{ref37} & 7.50 & 8.00 & $8.00^{\dagger}$ & 8.00 \\
+ASR \cite{ref38} & 7.50 & 8.00 & $8.00^{\dagger}$ & 8.00 \\
+Pairs \cite{ref39} & 7.50 & $8.00^{\dagger}$ & $8.00^{\dagger}$ & 8.00 \\
+Rollout \cite{ref48} & 7.30 & $8.00^{\dagger}$ & $8.00^{\dagger}$ & $8.00^{\dagger}$ \\
+RBG & 8.00 & 8.00 & 8.00 & $8.00^{\dagger}$ \\
+RQDP & \textbf{7.10} & 8.00 & 8.00 & $8.00^{\dagger}$ \\
+RQDP-A & \textbf{7.10} & 8.00 & 8.00 & 8.00 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\parbox{\linewidth}{\footnotesize All columns use adapted policy criteria under the same admissible states, full-record feedback, unit costs, $r=1$, and half-count thresholds. Values without a marker were measured on every planned batch. $\dagger$ denotes an exactly bounded cost, not a completed baseline run: RQDP-A found an optimal worst cost of 8 for every batch in that dataset, while verifying all eight records always costs at most 8. Runtime completion is reported separately. The cited papers did not report these numbers.}
+\end{table}

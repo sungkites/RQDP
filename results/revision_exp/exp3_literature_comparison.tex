@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean worst-case record inspections on size-eight tasks (lower is better).}
+\label{tab:literature_criteria}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\toprule
+Policy & Flights ($N=10$) & UniAssets ($N=145$) & Hospital ($N=100$) & Beers ($N=242$) \\
+\midrule
+IG & 7.70 & 8.00 & \textemdash\,(0/100) & \textemdash\,(241/242) \\
+EC$^2$ \cite{ref37} & 7.50 & 8.00 & \textemdash\,(0/100) & 8.00 \\
+ASR \cite{ref38} & 7.50 & 8.00 & \textemdash\,(0/100) & 8.00 \\
+Pairs \cite{ref39} & 7.50 & \textemdash\,(142/145) & \textemdash\,(0/100) & 8.00 \\
+Rollout \cite{ref48} & 7.30 & \textemdash\,(144/145) & \textemdash\,(0/100) & \textemdash\,(241/242) \\
+RBG & 8.00 & 8.00 & 8.00 & \textemdash\,(241/242) \\
+RQDP & \textbf{7.10} & 8.00 & 8.00 & \textemdash\,(241/242) \\
+RQDP-A & \textbf{7.10} & 8.00 & 8.00 & 8.00 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\parbox{\linewidth}{\footnotesize Values were measured under one adapted protocol; they are not numbers copied from the cited papers or runs of their complete systems. All policies use the same admissible states, full-record feedback, unit costs, $r=1$, and half-count thresholds. A dash gives completed/planned tasks when the 60-s time limit, 2-million-state limit, or 120,000-world finite-state cap prevented a full-cell mean.}
+\end{table}

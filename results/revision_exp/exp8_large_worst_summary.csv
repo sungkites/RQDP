@@ -1,0 +1,13 @@
+﻿dataset,size,n_total,rbg_completed,rqdp_completed,n_paired,mean_rbg_minus_optimal_worst,max_rbg_minus_optimal_worst,exact_match_count,timeout,memory_limit
+assets,16,30,29,30,29,0.0,0,29,1,0
+assets,24,30,30,30,30,0.0,0,30,0,0
+assets,32,30,30,30,30,0.0,0,30,0,0
+beers,16,30,28,30,28,0.0,0,28,2,0
+beers,24,30,30,30,30,0.0,0,30,0,0
+beers,32,30,30,30,30,0.0,0,30,0,0
+flights,16,5,5,5,5,2.6,3,0,0,0
+flights,24,3,3,3,3,4.3333,5,0,0,0
+flights,32,2,2,2,2,5.5,6,0,0,0
+hospital,16,30,30,30,30,0.0,0,30,0,0
+hospital,24,30,21,30,21,0.0,0,21,9,0
+hospital,32,25,0,25,0,,,0,25,0
