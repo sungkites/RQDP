@@ -1,0 +1,19 @@
+{
+  "experiment": "exp1",
+  "git_commit": "5fcd5238c7869b8b34aa98a8ed60504fb480e2b4",
+  "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+  "logical_cpus": 100,
+  "python_version": "3.12.3 (main, Nov  6 2025, 13:44:16) [GCC 13.3.0]",
+  "platform": "Linux-6.14.0-33-generic-x86_64-with-glibc2.39",
+  "workers": 1,
+  "time_limit_seconds": 10.0,
+  "state_limit": 200000,
+  "memory_total_gib": 117.979,
+  "created_utc": "2026-11-30T08:04:08.228139+00:00",
+  "dry_run": false,
+  "jobs": 2400,
+  "batch_count": 100,
+  "injection": "deterministic legal out-of-candidate predicate index",
+  "rss_sampling_interval_ms": 5,
+  "metadata_enrichment": "CPU model from same A100 host /proc/cpuinfo; original meta retained"
+}

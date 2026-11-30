@@ -1,0 +1,50 @@
+{
+  "source_commit": "5fcd5238c7869b8b34aa98a8ed60504fb480e2b4",
+  "checks": {
+    "exp1": {
+      "rows": 2400,
+      "statuses": {
+        "completed": 1936,
+        "model_violation": 464
+      },
+      "sha256": "cb9a857cea667717e7041985ee1881f3b0c9ace5c58ec42ab2e3989a97115fdd",
+      "workers": 1,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "safe_case_wrong_answers": 0,
+      "underestimated_premature_wrong": 61
+    },
+    "exp2": {
+      "rows": 4950,
+      "statuses": {
+        "completed": 4446,
+        "timeout": 504
+      },
+      "sha256": "e2bc4bc4d4d02dfe2f5fe16778805a175acb9d7f6a596f3a00ebe41f9150d24c",
+      "workers": 16,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "paired_tasks": 1650
+    },
+    "exp3": {
+      "rows": 3976,
+      "statuses": {
+        "completed": 3468,
+        "state_limit": 497,
+        "timeout": 11
+      },
+      "sha256": "2ddc3f6cf79526753e291f160cc883de6a57ee1d5bc206eff62c50a17bf99233",
+      "workers": 8,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "batch_count": 497
+    },
+    "exp4": {
+      "rows": 81,
+      "statuses": {
+        "completed": 81
+      },
+      "sha256": "132c839107acf02c1144bb05bbb2396619fa6321065e7728d41737a7cb0e7ce0",
+      "workers": 1,
+      "cpu_model": "Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz",
+      "confirmed_answer_errors": 0
+    }
+  }
+}

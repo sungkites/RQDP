@@ -1,0 +1,13 @@
+﻿size,dataset,n_paired,n_total,mean_rbg_minus_rqdp_reference_cost,median_rbg_minus_rqdp_reference_cost
+16,assets,180,180,-0.1167,0.0
+16,beers,180,180,0.4278,0.0
+16,flights,28,30,-0.75,0.0
+16,hospital,180,180,0.0222,0.0
+24,assets,180,180,-0.0722,0.0
+24,beers,179,180,0.5978,0
+24,flights,13,18,-5.8462,-6
+24,hospital,90,180,0.6889,0.0
+32,assets,180,180,-0.1389,0.0
+32,beers,162,180,0.716,0.0
+32,flights,6,12,-5.1667,-5.0
+32,hospital,75,150,1.8933,0
