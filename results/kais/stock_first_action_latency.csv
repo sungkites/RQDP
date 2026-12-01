@@ -1,0 +1,15 @@
+﻿size,threshold_mode,r_set,cost_mode,method,complete_conditions,total_conditions,completed_runs,total_runs,state_limit_runs,timeout_runs,memory_limit_runs,median_first_action_ms,finite_eligible_conditions,common_completed_conditions,common_median_first_action_ms
+8,half,1,unit,asrn_greedy,30,30,90,90,0,0,0,166.919732,30,30,166.919732
+8,half,1,unit,ec2,30,30,90,90,0,0,0,689.960024,30,30,689.960024
+8,half,1,unit,mes_risk,30,30,90,90,0,0,0,0.5125915000000001,30,30,0.5125915000000001
+8,half,1,unit,pairs,30,30,90,90,0,0,0,697.1881765,30,30,697.1881765
+8,half,1,unit,qgr_greedy,30,30,90,90,0,0,0,166.9434675,30,30,166.9434675
+8,half,1,unit,rbg,30,30,90,90,0,0,0,1.7845835,30,30,1.7845835
+8,half,1,unit,three_r,30,30,90,90,0,0,0,0.1694075,30,30,0.1694075
+16,half,1,unit,asrn_greedy,0,15,0,45,45,0,0,,0,0,
+16,half,1,unit,ec2,0,15,0,45,45,0,0,,0,0,
+16,half,1,unit,mes_risk,15,15,45,45,0,0,0,0.881179,0,0,
+16,half,1,unit,pairs,0,15,0,45,45,0,0,,0,0,
+16,half,1,unit,qgr_greedy,0,15,0,45,45,0,0,,0,0,
+16,half,1,unit,rbg,15,15,45,45,0,0,0,3.618642,0,0,
+16,half,1,unit,three_r,15,15,45,45,0,0,0,0.257604,0,0,

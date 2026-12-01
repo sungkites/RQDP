@@ -1,2 +1,3 @@
-# Python 3.12. Experiment runners use the standard library; figures use Matplotlib.
+# Python 3.12. Matplotlib is used for figures and psutil for resource measurements.
 matplotlib>=3.8
+psutil>=5.9
